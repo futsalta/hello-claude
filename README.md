@@ -14,7 +14,7 @@ print(greet(name))
 ## Features
 
 - Greet anyone by name
-- Recieve a friendly message back
+- Receive a friendly message back
 - Works with Python 3.8+
 
 ## Contributing
